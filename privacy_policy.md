@@ -1,6 +1,6 @@
 # FishMate プライバシーポリシー
 
-最終更新日: 2026年6月12日
+最終更新日: 2026年7月19日
 
 本プライバシーポリシーは、アプリケーション「FishMate」（以下「本アプリ」）における、
 利用者の情報の取得、利用、管理について定めるものです。
@@ -8,7 +8,6 @@
 ## 1. 事業者情報
 
 - アプリ名: FishMate
-- 開発者: （※個人/事業者名を記載してください）
 - お問い合わせ先: dadagagaga15@gmail.com
 
 ## 2. 取得する情報
@@ -37,6 +36,7 @@
 ### 2.5 自動的に取得する情報
 - アプリの利用状況、エラー情報（クラッシュレポート等）
 - デバイス情報（OS種別・バージョン等）
+- 広告識別子（Advertising ID）等、広告配信に用いられる端末情報（下記「5. 外部サービスの利用」参照）
 
 ## 3. 情報の利用目的
 
@@ -67,8 +67,11 @@
 - **Google / Apple ログイン**（OAuth認証）
   - https://policies.google.com/privacy
   - https://www.apple.com/legal/privacy/
-
-（広告SDK・クラッシュレポートツールを導入した場合は、本項に追記します）
+- **Google AdMob**（広告配信）
+  - 本アプリは広告配信サービス「Google AdMob」を利用しています。AdMobは、広告の配信・最適化のために、広告識別子（Advertising ID）等の端末情報を取得する場合があります。
+  - https://policies.google.com/privacy
+- **Google Play課金 / Apple App Store課金**（アプリ内課金）
+  - 本アプリは「FishMate プレミアム」サブスクリプションの提供にあたり、ご利用のプラットフォームに応じてGoogle Play課金（Google Play Billing）またはApple App Store課金（In-App Purchase）を利用しています。決済処理はGoogleまたはApple社が行い、本アプリはクレジットカード番号等の決済情報を取得・保存しません。
 
 ## 6. 情報の保管・削除
 
